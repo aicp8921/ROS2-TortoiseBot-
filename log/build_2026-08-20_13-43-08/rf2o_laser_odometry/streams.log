@@ -1,0 +1,31 @@
+[0.075s] Invoking command in '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bbgbot3/bbgbot3_ws/install/teleop_pkg:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg:/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry -- -j4 -l4
+[1.228s] [ 20%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o[0m
+[53.904s] [ 40%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o[0m
+[132.236s] [ 60%] [32m[1mLinking CXX executable rf2o_laser_odometry_node[0m
+[138.185s] [ 60%] Built target rf2o_laser_odometry_node
+[138.320s] [ 80%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o[0m
+[217.204s] [100%] [32m[1mLinking CXX static library librf2o_laser_odometry.a[0m
+[219.013s] [100%] Built target rf2o_laser_odometry
+[219.187s] Invoked command in '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bbgbot3/bbgbot3_ws/install/teleop_pkg:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg:/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry -- -j4 -l4
+[219.231s] Invoking command in '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bbgbot3/bbgbot3_ws/install/teleop_pkg:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg:/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry
+[219.260s] -- Install configuration: ""
+[219.264s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node
+[219.347s] -- Set runtime path of "/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node" to ""
+[219.347s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch
+[219.349s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py
+[219.351s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry
+[219.352s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry
+[219.354s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh
+[219.355s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv
+[219.357s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh
+[219.357s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv
+[219.359s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash
+[219.360s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh
+[219.360s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh
+[219.361s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv
+[219.363s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv
+[219.365s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry
+[219.366s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake
+[219.366s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake
+[219.367s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml
+[219.379s] Invoked command in '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bbgbot3/bbgbot3_ws/install/teleop_pkg:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg:/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry

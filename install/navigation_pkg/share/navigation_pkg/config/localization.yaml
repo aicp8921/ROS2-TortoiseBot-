@@ -1,0 +1,52 @@
+amcl:
+  ros__parameters:
+
+    use_sim_time: false
+
+    # Frames
+    base_frame_id: "base_link"
+    odom_frame_id: "odom"
+    global_frame_id: "map"
+
+    # Laser
+    scan_topic: "/scan"
+
+    # Motion model
+    robot_model_type: "nav2_amcl::DifferentialMotionModel"
+
+    # Initial pose will be set from RViz
+    set_initial_pose: false
+
+    # AMCL update settings
+    min_particles: 300
+    max_particles: 1500
+
+    update_min_d: 0.05
+    update_min_a: 0.10
+
+    resample_interval: 1
+
+    # Laser model
+    laser_model_type: "likelihood_field"
+
+    laser_max_range: 64.0
+    laser_min_range: 0.10
+
+    laser_likelihood_max_dist: 2.0
+
+    # Beam skipping
+    do_beamskip: false
+
+    # Odometry noise
+    alpha1: 0.2
+    alpha2: 0.2
+    alpha3: 0.2
+    alpha4: 0.2
+    alpha5: 0.2
+
+    # Transform tolerance
+    transform_tolerance: 1.0
+
+    # Publishing
+    tf_broadcast: true
+    save_pose_rate: 0.5

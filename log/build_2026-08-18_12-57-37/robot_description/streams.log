@@ -1,0 +1,33 @@
+[1.227s] Invoking command in '/home/bbgbot3/bbgbot3_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg:/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/robot_description -- -j4 -l4
+[1.399s] Invoked command in '/home/bbgbot3/bbgbot3_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg:/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/robot_description -- -j4 -l4
+[1.451s] Invoking command in '/home/bbgbot3/bbgbot3_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg:/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/robot_description
+[1.504s] -- Install configuration: ""
+[1.506s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf
+[1.508s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/caster.xacro
+[1.509s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/properties.xacro
+[1.510s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/camera.xacro
+[1.511s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/wheel.xacro
+[1.516s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/base.xacro
+[1.517s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/materials.xacro
+[1.517s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/ros2_control.xacro
+[1.518s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/robot.urdf.xacro
+[1.521s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/lidar.xacro
+[1.522s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch
+[1.523s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch/slam.launch.py
+[1.550s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch/display.launch.py
+[1.551s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+[1.551s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+[1.551s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+[1.552s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+[1.552s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/path.sh
+[1.553s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/path.dsv
+[1.553s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.bash
+[1.553s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.sh
+[1.554s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.zsh
+[1.562s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.dsv
+[1.563s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.dsv
+[1.563s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description
+[1.564s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+[1.564s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+[1.565s] -- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.xml
+[1.566s] Invoked command in '/home/bbgbot3/bbgbot3_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg:/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/robot_description

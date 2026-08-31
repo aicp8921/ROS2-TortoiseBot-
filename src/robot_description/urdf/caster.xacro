@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<robot name="bbgbot3" xmlns:xacro="http://www.ros.org/wiki/xacro"> 
+
+    <link name="caster_mount_link">
+        <visual>
+            <geometry>
+                <box size="${caster_mount_length} ${caster_mount_width} ${caster_mount_height}"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+        <collision>
+            <geometry>
+                <box size="${caster_mount_length} ${caster_mount_width} ${caster_mount_height}"/>
+            </geometry>
+        </collision>
+        <inertial>
+            <mass value="${caster_mount_mass}"/>
+            <inertia
+            ixx="0.00002"
+            iyy="0.00002"
+            izz="0.00002"
+            ixy="0"
+            ixz="0"
+            iyz="0"/>
+        </inertial>
+        
+    </link>
+
+    <joint name="caster_mount_joint" type="fixed">
+        <parent link="bottom_plate_link"/>
+        <child link="caster_mount_link"/>
+        <origin xyz="0.056 0 -${caster_mount_height/2}" rpy="0 0 1.5708"/>
+    </joint>
+
+    <link name="caster_link">
+        <visual>
+            <geometry>
+                <sphere radius="${caster_radius}"/>
+            </geometry>
+            <material name="aluminum"/>
+        </visual>
+        <collision>
+            <geometry>
+                <sphere radius="${caster_radius}"/>
+            </geometry>
+        </collision>
+        <inertial>
+            <mass value="${caster_mass}"/>
+            <inertia
+                ixx="0.00002"
+                iyy="0.00002"
+                izz="0.00002"
+                ixy="0"
+                ixz="0"
+                iyz="0"/>
+        </inertial>
+    </link>
+
+    <joint name="caster_joint" type="fixed">
+        <parent link="caster_mount_link"/>
+        <child link="caster_link"/>
+        <origin xyz="0 0 -${caster_mount_height/2}" rpy="0 0 0"/>
+        <axis xyz="1 1 1"/>
+    </joint>
+
+</robot>

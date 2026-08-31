@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<robot name="bbgbot3" xmlns:xacro="http://www.ros.org/wiki/xacro"> 
+
+    <xacro:include filename="properties.xacro"/>
+    <xacro:include filename="base.xacro"/>
+    <xacro:include filename="lidar.xacro"/>
+    <xacro:include filename="materials.xacro"/>
+    <xacro:include filename="wheel.xacro"/>
+    <xacro:include filename="caster.xacro"/>
+    
+    <xacro:include filename="ros2_control.xacro"/>
+    <xacro:include filename="camera.xacro"/>
+    
+
+</robot>

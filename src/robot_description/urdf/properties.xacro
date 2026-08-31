@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<robot name="bbgbot3" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:property name="wheel_radius" value="0.0325"/>
+    <xacro:property name="wheel_width" value="0.026"/>
+    <xacro:property name="wheel_mass" value="0.20"/>
+    <xacro:property name="wheel_separation" value="0.166"/> 
+
+    <xacro:property name="caster_mount_height" value="0.006"/>
+    <xacro:property name="caster_mount_width" value="0.015"/>
+    <xacro:property name="caster_mount_length" value="0.027"/>
+    <xacro:property name="caster_mount_mass" value="0.05"/>
+
+    <xacro:property name="caster_radius" value="0.005"/>
+    <xacro:property name="caster_mass" value="0.08"/>
+
+    <xacro:property name="base_link_length" value="0.0025"/>
+    <xacro:property name="base_link_radius" value="0.07"/>
+    
+    <xacro:property name="pillar_link_length" value="0.04"/>
+    <xacro:property name="pillar_link_radius" value="0.0025"/>
+
+    <xacro:property name="lidar_radius" value="0.035"/>
+    <xacro:property name="lidar_length" value="0.015"/>
+    <xacro:property name="lidar_mass" value="0.17"/>
+
+    <xacro:property name="lidar_mount_length" value="0.04"/> 
+    <xacro:property name="lidar_mount_width"  value="0.04"/> 
+    <xacro:property name="lidar_mount_height" value="0.02"/> 
+    <xacro:property name="lidar_mount_mass"   value="0.03"/>
+
+</robot>

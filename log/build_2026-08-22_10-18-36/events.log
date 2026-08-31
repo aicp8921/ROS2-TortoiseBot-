@@ -1,0 +1,272 @@
+[0.000000] (-) TimerEvent: {}
+[0.000589] (motor_driver_pkg) JobQueued: {'identifier': 'motor_driver_pkg', 'dependencies': OrderedDict()}
+[0.000758] (rf2o_laser_odometry) JobQueued: {'identifier': 'rf2o_laser_odometry', 'dependencies': OrderedDict()}
+[0.000866] (robot_description) JobQueued: {'identifier': 'robot_description', 'dependencies': OrderedDict()}
+[0.000947] (teleop_pkg) JobQueued: {'identifier': 'teleop_pkg', 'dependencies': OrderedDict()}
+[0.001022] (ydlidar_ros2_driver) JobQueued: {'identifier': 'ydlidar_ros2_driver', 'dependencies': OrderedDict()}
+[0.001100] (motor_driver_pkg) JobStarted: {'identifier': 'motor_driver_pkg'}
+[0.078912] (-) TimerEvent: {}
+[0.100846] (rf2o_laser_odometry) JobStarted: {'identifier': 'rf2o_laser_odometry'}
+[0.121966] (robot_description) JobStarted: {'identifier': 'robot_description'}
+[0.144773] (teleop_pkg) JobStarted: {'identifier': 'teleop_pkg'}
+[0.179678] (-) TimerEvent: {}
+[0.281347] (-) TimerEvent: {}
+[0.382314] (-) TimerEvent: {}
+[0.483238] (-) TimerEvent: {}
+[0.584089] (-) TimerEvent: {}
+[0.684895] (-) TimerEvent: {}
+[0.785650] (-) TimerEvent: {}
+[0.886357] (-) TimerEvent: {}
+[0.987092] (-) TimerEvent: {}
+[1.087862] (-) TimerEvent: {}
+[1.188655] (-) TimerEvent: {}
+[1.289398] (-) TimerEvent: {}
+[1.390092] (-) TimerEvent: {}
+[1.490869] (-) TimerEvent: {}
+[1.560363] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'cmake'}
+[1.565918] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'build'}
+[1.568616] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry', '--', '-j4', '-l4'], 'cwd': '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'bbgbot3'), ('SSH_CLIENT', '192.168.1.17 36742 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/bbgbot3'), ('OLDPWD', '/home/bbgbot3'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bbgbot3'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '13'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.17 36742 192.168.1.3 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.584024] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'cmake'}
+[1.591015] (-) TimerEvent: {}
+[1.593694] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'build'}
+[1.595104] (robot_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/bbgbot3/bbgbot3_ws/build/robot_description', '--', '-j4', '-l4'], 'cwd': '/home/bbgbot3/bbgbot3_ws/build/robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'bbgbot3'), ('SSH_CLIENT', '192.168.1.17 36742 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/bbgbot3'), ('OLDPWD', '/home/bbgbot3'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bbgbot3'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '13'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/bbgbot3/bbgbot3_ws/build/robot_description'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.17 36742 192.168.1.3 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.691197] (-) TimerEvent: {}
+[1.792025] (-) TimerEvent: {}
+[1.892964] (-) TimerEvent: {}
+[1.996842] (-) TimerEvent: {}
+[2.097556] (-) TimerEvent: {}
+[2.199552] (-) TimerEvent: {}
+[2.300846] (-) TimerEvent: {}
+[2.401721] (-) TimerEvent: {}
+[2.502686] (-) TimerEvent: {}
+[2.529280] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 40%] Built target rf2o_laser_odometry\n'}
+[2.563386] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] Built target rf2o_laser_odometry_node\n'}
+[2.602880] (-) TimerEvent: {}
+[2.703734] (-) TimerEvent: {}
+[2.804495] (-) TimerEvent: {}
+[2.905352] (-) TimerEvent: {}
+[3.006546] (-) TimerEvent: {}
+[3.037598] (robot_description) CommandEnded: {'returncode': 0}
+[3.044879] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'install'}
+[3.081036] (robot_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/bbgbot3/bbgbot3_ws/build/robot_description'], 'cwd': '/home/bbgbot3/bbgbot3_ws/build/robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'bbgbot3'), ('SSH_CLIENT', '192.168.1.17 36742 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/bbgbot3'), ('OLDPWD', '/home/bbgbot3'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bbgbot3'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '13'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/bbgbot3/bbgbot3_ws/build/robot_description'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.17 36742 192.168.1.3 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.089559] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[3.099031] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'install'}
+[3.107178] (-) TimerEvent: {}
+[3.110678] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry'], 'cwd': '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'bbgbot3'), ('SSH_CLIENT', '192.168.1.17 36742 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/bbgbot3'), ('OLDPWD', '/home/bbgbot3'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bbgbot3'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '13'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.17 36742 192.168.1.3 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.128081] (robot_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.135613] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf\n'}
+[3.140063] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/caster.xacro\n'}
+[3.140804] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/properties.xacro\n'}
+[3.141442] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/camera.xacro\n'}
+[3.142442] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/wheel.xacro\n'}
+[3.143269] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/base.xacro\n'}
+[3.144404] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/materials.xacro\n'}
+[3.145087] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/ros2_control.xacro\n'}
+[3.145735] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/robot.urdf.xacro\n'}
+[3.146184] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/lidar.xacro\n'}
+[3.146644] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch\n'}
+[3.148653] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.149382] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch/bringup.launch.py\n'}
+[3.150043] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch/slam.launch.py\n'}
+[3.150499] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch/display.launch.py\n'}
+[3.150847] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch/.bringup.launch.py.swp\n'}
+[3.155005] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description\n'}
+[3.155760] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node\n'}
+[3.156813] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description\n'}
+[3.158453] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch\n'}
+[3.159500] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh\n'}
+[3.160817] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv\n'}
+[3.161866] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py\n'}
+[3.162850] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/path.sh\n'}
+[3.163567] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/path.dsv\n'}
+[3.164515] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.bash\n'}
+[3.165288] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry\n'}
+[3.166188] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.sh\n'}
+[3.166634] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.zsh\n'}
+[3.168034] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry\n'}
+[3.168973] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.dsv\n'}
+[3.170147] (robot_description) StdoutLine: {'line': b'-- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.dsv\n'}
+[3.170620] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh\n'}
+[3.171077] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv\n'}
+[3.171482] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh\n'}
+[3.171874] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv\n'}
+[3.172938] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description\n'}
+[3.173598] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash\n'}
+[3.176822] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake\n'}
+[3.177608] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh\n'}
+[3.178162] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake\n'}
+[3.178848] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh\n'}
+[3.179375] (robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.xml\n'}
+[3.182579] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv\n'}
+[3.183316] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv\n'}
+[3.194040] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry\n'}
+[3.198769] (robot_description) CommandEnded: {'returncode': 0}
+[3.205476] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake\n'}
+[3.208832] (-) TimerEvent: {}
+[3.211015] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake\n'}
+[3.215091] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml\n'}
+[3.309088] (-) TimerEvent: {}
+[3.339690] (robot_description) JobEnded: {'identifier': 'robot_description', 'rc': 0}
+[3.343866] (ydlidar_ros2_driver) JobStarted: {'identifier': 'ydlidar_ros2_driver'}
+[3.373283] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[3.411358] (-) TimerEvent: {}
+[3.490114] (rf2o_laser_odometry) JobEnded: {'identifier': 'rf2o_laser_odometry', 'rc': 0}
+[3.496739] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'cmake'}
+[3.503657] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'build'}
+[3.511852] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver', '--', '-j4', '-l4'], 'cwd': '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'bbgbot3'), ('SSH_CLIENT', '192.168.1.17 36742 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/bbgbot3'), ('OLDPWD', '/home/bbgbot3'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bbgbot3'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '13'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.17 36742 192.168.1.3 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.517637] (-) TimerEvent: {}
+[3.618328] (-) TimerEvent: {}
+[3.719091] (-) TimerEvent: {}
+[3.828638] (-) TimerEvent: {}
+[3.931164] (-) TimerEvent: {}
+[4.036108] (-) TimerEvent: {}
+[4.108074] (ydlidar_ros2_driver) StdoutLine: {'line': b'[ 50%] Built target ydlidar_ros2_driver_client\n'}
+[4.136276] (-) TimerEvent: {}
+[4.210687] (ydlidar_ros2_driver) StdoutLine: {'line': b'[100%] Built target ydlidar_ros2_driver_node\n'}
+[4.236507] (-) TimerEvent: {}
+[4.254103] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[4.286841] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'install'}
+[4.293482] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver'], 'cwd': '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'bbgbot3'), ('SSH_CLIENT', '192.168.1.17 36742 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/bbgbot3'), ('OLDPWD', '/home/bbgbot3'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'bbgbot3'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '13'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.17 36742 192.168.1.3 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[4.336756] (-) TimerEvent: {}
+[4.350585] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.361854] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node\n'}
+[4.373075] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client\n'}
+[4.376074] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch\n'}
+[4.378157] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py\n'}
+[4.379231] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py\n'}
+[4.380102] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py\n'}
+[4.381086] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params\n'}
+[4.383492] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini.yaml\n'}
+[4.385170] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/Tmini-Plus-SH.yaml\n'}
+[4.386692] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml\n'}
+[4.388428] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml\n'}
+[4.389944] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml\n'}
+[4.391553] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/sdm15.yaml\n'}
+[4.393083] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml\n'}
+[4.394646] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml\n'}
+[4.396287] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml\n'}
+[4.397890] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml\n'}
+[4.399332] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml\n'}
+[4.401005] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml\n'}
+[4.402711] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml\n'}
+[4.404285] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G4.yaml\n'}
+[4.405746] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS5.yaml\n'}
+[4.407476] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X3.yaml\n'}
+[4.409319] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup\n'}
+[4.412738] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh\n'}
+[4.414155] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config\n'}
+[4.417774] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz\n'}
+[4.430623] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver\n'}
+[4.432554] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver\n'}
+[4.435898] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh\n'}
+[4.442477] (-) TimerEvent: {}
+[4.444307] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv\n'}
+[4.445660] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh\n'}
+[4.446699] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv\n'}
+[4.447797] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash\n'}
+[4.448604] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh\n'}
+[4.454514] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh\n'}
+[4.455042] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv\n'}
+[4.455548] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv\n'}
+[4.459427] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver\n'}
+[4.463529] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake\n'}
+[4.464870] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake\n'}
+[4.465458] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml\n'}
+[4.473404] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[4.542790] (-) TimerEvent: {}
+[4.577017] (ydlidar_ros2_driver) JobEnded: {'identifier': 'ydlidar_ros2_driver', 'rc': 0}
+[4.642981] (-) TimerEvent: {}
+[4.744436] (-) TimerEvent: {}
+[4.845297] (-) TimerEvent: {}
+[4.946126] (-) TimerEvent: {}
+[5.047314] (-) TimerEvent: {}
+[5.148690] (-) TimerEvent: {}
+[5.249786] (-) TimerEvent: {}
+[5.350826] (-) TimerEvent: {}
+[5.452143] (-) TimerEvent: {}
+[5.553058] (-) TimerEvent: {}
+[5.653944] (-) TimerEvent: {}
+[5.754873] (-) TimerEvent: {}
+[5.855823] (-) TimerEvent: {}
+[5.956912] (-) TimerEvent: {}
+[6.058336] (-) TimerEvent: {}
+[6.159366] (-) TimerEvent: {}
+[6.260507] (-) TimerEvent: {}
+[6.361491] (-) TimerEvent: {}
+[6.462493] (-) TimerEvent: {}
+[6.563438] (-) TimerEvent: {}
+[6.664507] (-) TimerEvent: {}
+[6.765509] (-) TimerEvent: {}
+[6.866417] (-) TimerEvent: {}
+[6.967300] (-) TimerEvent: {}
+[7.068257] (-) TimerEvent: {}
+[7.169416] (-) TimerEvent: {}
+[7.270495] (-) TimerEvent: {}
+[7.372798] (-) TimerEvent: {}
+[7.474841] (-) TimerEvent: {}
+[7.579342] (-) TimerEvent: {}
+[7.683829] (-) TimerEvent: {}
+[7.721431] (teleop_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/teleop_pkg', 'build', '--build-base', '/home/bbgbot3/bbgbot3_ws/build/teleop_pkg/build', 'install', '--record', '/home/bbgbot3/bbgbot3_ws/build/teleop_pkg/install.log', '--install-scripts', '$base/lib/teleop_pkg', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/bbgbot3/bbgbot3_ws/src/teleop_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'bbgbot3', 'SSH_CLIENT': '192.168.1.17 36742 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/bbgbot3', 'OLDPWD': '/home/bbgbot3', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'bbgbot3', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '13', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/bbgbot3/bbgbot3_ws/build/teleop_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.17 36742 192.168.1.3 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/bbgbot3/bbgbot3_ws/build/teleop_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[7.737222] (motor_driver_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/motor_driver_pkg', 'build', '--build-base', '/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/build', 'install', '--record', '/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/install.log', '--install-scripts', '$base/lib/motor_driver_pkg', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/bbgbot3/bbgbot3_ws/src/motor_driver_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'bbgbot3', 'SSH_CLIENT': '192.168.1.17 36742 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/bbgbot3', 'OLDPWD': '/home/bbgbot3', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'bbgbot3', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '13', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.17 36742 192.168.1.3 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[7.784274] (-) TimerEvent: {}
+[7.886091] (-) TimerEvent: {}
+[7.988398] (-) TimerEvent: {}
+[8.091886] (-) TimerEvent: {}
+[8.196174] (-) TimerEvent: {}
+[8.297247] (-) TimerEvent: {}
+[8.400134] (-) TimerEvent: {}
+[8.500979] (-) TimerEvent: {}
+[8.601874] (-) TimerEvent: {}
+[8.703507] (-) TimerEvent: {}
+[8.805282] (-) TimerEvent: {}
+[8.906044] (-) TimerEvent: {}
+[9.006855] (-) TimerEvent: {}
+[9.107675] (-) TimerEvent: {}
+[9.208487] (-) TimerEvent: {}
+[9.219864] (motor_driver_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[9.220907] (teleop_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[9.223359] (motor_driver_pkg) StdoutLine: {'line': b'writing ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/PKG-INFO\n'}
+[9.223893] (teleop_pkg) StdoutLine: {'line': b'writing ../../build/teleop_pkg/teleop_pkg.egg-info/PKG-INFO\n'}
+[9.225740] (motor_driver_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/dependency_links.txt\n'}
+[9.226561] (teleop_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/teleop_pkg/teleop_pkg.egg-info/dependency_links.txt\n'}
+[9.227647] (motor_driver_pkg) StdoutLine: {'line': b'writing entry points to ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/entry_points.txt\n'}
+[9.228389] (teleop_pkg) StdoutLine: {'line': b'writing entry points to ../../build/teleop_pkg/teleop_pkg.egg-info/entry_points.txt\n'}
+[9.228871] (teleop_pkg) StdoutLine: {'line': b'writing requirements to ../../build/teleop_pkg/teleop_pkg.egg-info/requires.txt\n'}
+[9.231653] (motor_driver_pkg) StdoutLine: {'line': b'writing requirements to ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/requires.txt\n'}
+[9.232318] (motor_driver_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/top_level.txt\n'}
+[9.235562] (teleop_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/teleop_pkg/teleop_pkg.egg-info/top_level.txt\n'}
+[9.238629] (motor_driver_pkg) StdoutLine: {'line': b"reading manifest file '../../build/motor_driver_pkg/motor_driver_pkg.egg-info/SOURCES.txt'\n"}
+[9.242822] (motor_driver_pkg) StdoutLine: {'line': b"writing manifest file '../../build/motor_driver_pkg/motor_driver_pkg.egg-info/SOURCES.txt'\n"}
+[9.243636] (teleop_pkg) StdoutLine: {'line': b"reading manifest file '../../build/teleop_pkg/teleop_pkg.egg-info/SOURCES.txt'\n"}
+[9.244318] (motor_driver_pkg) StdoutLine: {'line': b'running build\n'}
+[9.244722] (motor_driver_pkg) StdoutLine: {'line': b'running build_py\n'}
+[9.247416] (teleop_pkg) StdoutLine: {'line': b"writing manifest file '../../build/teleop_pkg/teleop_pkg.egg-info/SOURCES.txt'\n"}
+[9.248490] (teleop_pkg) StdoutLine: {'line': b'running build\n'}
+[9.249193] (teleop_pkg) StdoutLine: {'line': b'running build_py\n'}
+[9.251109] (motor_driver_pkg) StdoutLine: {'line': b'running install\n'}
+[9.252828] (motor_driver_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[9.253810] (teleop_pkg) StdoutLine: {'line': b'running install\n'}
+[9.254906] (teleop_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[9.261929] (motor_driver_pkg) StdoutLine: {'line': b'running install_data\n'}
+[9.263785] (teleop_pkg) StdoutLine: {'line': b'running install_data\n'}
+[9.266029] (motor_driver_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[9.267020] (teleop_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[9.274749] (motor_driver_pkg) StdoutLine: {'line': b"removing '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages/motor_driver_pkg-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[9.275824] (teleop_pkg) StdoutLine: {'line': b"removing '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages/teleop_pkg-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[9.277851] (teleop_pkg) StdoutLine: {'line': b'Copying ../../build/teleop_pkg/teleop_pkg.egg-info to /home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages/teleop_pkg-0.0.0-py3.10.egg-info\n'}
+[9.278985] (motor_driver_pkg) StdoutLine: {'line': b'Copying ../../build/motor_driver_pkg/motor_driver_pkg.egg-info to /home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages/motor_driver_pkg-0.0.0-py3.10.egg-info\n'}
+[9.285073] (motor_driver_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[9.286135] (teleop_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[9.308918] (-) TimerEvent: {}
+[9.388524] (motor_driver_pkg) StdoutLine: {'line': b'Installing motor_sub script to /home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/motor_driver_pkg\n'}
+[9.389142] (teleop_pkg) StdoutLine: {'line': b'Installing teleop script to /home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/teleop_pkg\n'}
+[9.391204] (teleop_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/bbgbot3/bbgbot3_ws/build/teleop_pkg/install.log'\n"}
+[9.391833] (motor_driver_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/install.log'\n"}
+[9.409359] (-) TimerEvent: {}
+[9.513820] (-) TimerEvent: {}
+[9.598643] (teleop_pkg) CommandEnded: {'returncode': 0}
+[9.614501] (-) TimerEvent: {}
+[9.635009] (teleop_pkg) JobEnded: {'identifier': 'teleop_pkg', 'rc': 0}
+[9.640417] (motor_driver_pkg) CommandEnded: {'returncode': 0}
+[9.676485] (motor_driver_pkg) JobEnded: {'identifier': 'motor_driver_pkg', 'rc': 0}
+[9.679531] (-) EventReactorShutdown: {}

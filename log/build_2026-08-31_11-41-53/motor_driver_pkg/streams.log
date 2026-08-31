@@ -1,0 +1,21 @@
+[5.188s] Invoking command in '/home/bbgbot3/bbgbot3_ws/src/motor_driver_pkg': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_driver_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/install.log --install-scripts $base/lib/motor_driver_pkg --single-version-externally-managed install_data
+[6.865s] running egg_info
+[6.869s] writing ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/PKG-INFO
+[6.870s] writing dependency_links to ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/dependency_links.txt
+[6.872s] writing entry points to ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/entry_points.txt
+[6.873s] writing requirements to ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/requires.txt
+[6.874s] writing top-level names to ../../build/motor_driver_pkg/motor_driver_pkg.egg-info/top_level.txt
+[6.885s] reading manifest file '../../build/motor_driver_pkg/motor_driver_pkg.egg-info/SOURCES.txt'
+[6.891s] writing manifest file '../../build/motor_driver_pkg/motor_driver_pkg.egg-info/SOURCES.txt'
+[6.892s] running build
+[6.893s] running build_py
+[6.896s] running install
+[6.905s] running install_lib
+[6.908s] running install_data
+[6.910s] running install_egg_info
+[6.915s] removing '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages/motor_driver_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[6.917s] Copying ../../build/motor_driver_pkg/motor_driver_pkg.egg-info to /home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages/motor_driver_pkg-0.0.0-py3.10.egg-info
+[6.926s] running install_scripts
+[7.044s] Installing motor_sub script to /home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/motor_driver_pkg
+[7.047s] writing list of installed files to '/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/install.log'
+[7.300s] Invoked command in '/home/bbgbot3/bbgbot3_ws/src/motor_driver_pkg' returned '0': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_driver_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/install.log --install-scripts $base/lib/motor_driver_pkg --single-version-externally-managed install_data

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="bbgbot3" xmlns:xacro="http://www.ros.org/wiki/xacro"> 
+
+    <material name="blue">
+        <color rgba="0 0 1 1"/>
+    </material>
+
+    <material name="black">
+        <color rgba="0 0 0 1"/>
+    </material>
+
+    <material name="aluminum">
+        <color rgba="0.88 0.89 0.93 1.0"/>
+    </material>
+
+    
+</robot>

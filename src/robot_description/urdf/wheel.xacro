@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<robot name="bbgbot3" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <link name="left_wheel_link">
+        <visual>
+            <geometry>
+                <cylinder radius="${wheel_radius}" length="${wheel_width}"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${wheel_radius}" length="${wheel_width}"/>
+            </geometry>
+        </collision>
+        <inertial>
+            <mass value="${wheel_mass}"/>
+            <inertia
+                ixx="0.00002"
+                iyy="0.00002"
+                izz="0.00002"
+                ixy="0"
+                ixz="0"
+                iyz="0"/>
+        </inertial>
+    </link>
+
+    <joint name="left_wheel_joint" type="continuous">
+        <parent link="bottom_plate_link"/>
+        <child link="left_wheel_link"/>
+        <origin xyz="0 0.083 ${wheel_radius-0.01}" rpy="-1.5708 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+
+    <link name="right_wheel_link">
+        <visual>
+            <geometry>
+                <cylinder radius="${wheel_radius}" length="${wheel_width}"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${wheel_radius}" length="${wheel_width}"/>
+            </geometry>
+        </collision>
+        <inertial>
+            <mass value="${wheel_mass}"/>
+            <inertia
+                ixx="0.00002"
+                iyy="0.00002"
+                izz="0.00002"
+                ixy="0"
+                ixz="0"
+                iyz="0"/>
+        </inertial>
+    </link>
+
+    <joint name="right_wheel_joint" type="continuous">
+        <parent link="bottom_plate_link"/>
+        <child link="right_wheel_link"/>
+        <origin xyz="0 -0.083 ${wheel_radius-0.01}" rpy="-1.5708 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+    
+</robot>

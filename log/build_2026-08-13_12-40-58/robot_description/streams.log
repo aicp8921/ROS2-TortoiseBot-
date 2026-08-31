@@ -1,0 +1,56 @@
+[0.060s] Invoking command in '/home/bbgbot3/bbgbot3_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/bbgbot3/bbgbot3_ws/src/robot_description -DCMAKE_INSTALL_PREFIX=/home/bbgbot3/bbgbot3_ws/install/robot_description
+[0.326s] -- The C compiler identification is GNU 11.4.0
+[0.581s] -- The CXX compiler identification is GNU 11.4.0
+[0.611s] -- Detecting C compiler ABI info
+[0.915s] -- Detecting C compiler ABI info - done
+[0.941s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.941s] -- Detecting C compile features
+[0.943s] -- Detecting C compile features - done
+[0.954s] -- Detecting CXX compiler ABI info
+[1.289s] -- Detecting CXX compiler ABI info - done
+[1.317s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.317s] -- Detecting CXX compile features
+[1.319s] -- Detecting CXX compile features - done
+[1.346s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.036s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.592s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.012s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.017s] -- Added test 'lint_cmake' to check CMake code style
+[3.020s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.033s] -- Added test 'xmllint' to check XML markup files
+[3.040s] -- Configuring done
+[3.059s] -- Generating done
+[3.067s] -- Build files have been written to: /home/bbgbot3/bbgbot3_ws/build/robot_description
+[3.082s] Invoked command in '/home/bbgbot3/bbgbot3_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/bbgbot3/bbgbot3_ws/src/robot_description -DCMAKE_INSTALL_PREFIX=/home/bbgbot3/bbgbot3_ws/install/robot_description
+[3.089s] Invoking command in '/home/bbgbot3/bbgbot3_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/robot_description -- -j4 -l4
+[3.232s] Invoked command in '/home/bbgbot3/bbgbot3_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/robot_description -- -j4 -l4
+[3.242s] Invoking command in '/home/bbgbot3/bbgbot3_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/robot_description
+[3.268s] -- Install configuration: ""
+[3.269s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf
+[3.269s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/caster.xacro
+[3.270s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/properties.xacro
+[3.271s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/camera.xacro
+[3.272s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/wheel.xacro
+[3.273s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/base.xacro
+[3.274s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/materials.xacro
+[3.275s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/ros2_control.xacro
+[3.276s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/robot.urdf.xacro
+[3.277s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/urdf/lidar.xacro
+[3.278s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch
+[3.279s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/launch/display.launch.py
+[3.280s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+[3.282s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+[3.284s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+[3.285s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+[3.286s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/path.sh
+[3.287s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/environment/path.dsv
+[3.288s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.bash
+[3.289s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.sh
+[3.290s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.zsh
+[3.292s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/local_setup.dsv
+[3.293s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.dsv
+[3.294s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description
+[3.296s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+[3.297s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+[3.298s] -- Installing: /home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.xml
+[3.304s] Invoked command in '/home/bbgbot3/bbgbot3_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/robot_description

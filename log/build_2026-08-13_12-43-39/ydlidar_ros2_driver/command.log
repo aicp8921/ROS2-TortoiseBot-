@@ -1,0 +1,4 @@
+Invoking command in '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver': /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver -- -j4 -l4
+Invoked command in '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver' returned '0': /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver -- -j4 -l4
+Invoking command in '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver': /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver
+Invoked command in '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver' returned '0': /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver

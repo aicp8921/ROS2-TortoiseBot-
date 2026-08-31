@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="bbgbot3">
+
+    <!-- =================================================================== -->
+    <!--                         LIDAR MOUNT LINK                            -->
+    <!-- =================================================================== -->
+    <link name="lidar_mount_link">
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <box size="${lidar_mount_length} ${lidar_mount_width} ${lidar_mount_height}"/>
+            </geometry>
+            <material name="blue"/>
+        </visual>
+
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <box size="${lidar_mount_length} ${lidar_mount_width} ${lidar_mount_height}"/>
+            </geometry>
+        </collision>
+
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <mass value="${lidar_mount_mass}"/>
+            <inertia ixx="${(1.0/12.0) * lidar_mount_mass * (lidar_mount_width*lidar_mount_width + lidar_mount_height*lidar_mount_height)}" ixy="0.0" ixz="0.0"
+                     iyy="${(1.0/12.0) * lidar_mount_mass * (lidar_mount_length*lidar_mount_length + lidar_mount_height*lidar_mount_height)}" iyz="0.0"
+                     izz="${(1.0/12.0) * lidar_mount_mass * (lidar_mount_length*lidar_mount_length + lidar_mount_width*lidar_mount_width)}"/>
+        </inertial>
+    </link>
+
+    <!-- Joint 1: Connects Top Plate to LiDAR Mount -->
+    <joint name="lidar_mount_joint" type="fixed">
+        <parent link="top_plate_link"/>
+        <child link="lidar_mount_link"/>
+        <!-- Places bottom of mount flat on top_plate_link -->
+        <origin xyz="0 0 ${(lidar_mount_height / 2.0)}" rpy="0 0 0"/>
+    </joint>
+
+    <!-- =================================================================== -->
+    <!--                         LIDAR SENSOR LINK                           -->
+    <!-- =================================================================== -->
+    <link name="laser_frame">
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <cylinder radius="${lidar_radius}" length="${lidar_length}"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <cylinder radius="${lidar_radius}" length="${lidar_length}"/>
+            </geometry>
+        </collision>
+
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <mass value="${lidar_mass}"/>
+            <inertia ixx="${(1.0/12.0) * lidar_mass * (3*lidar_radius*lidar_radius + lidar_length*lidar_length)}" ixy="0.0" ixz="0.0"
+                     iyy="${(1.0/12.0) * lidar_mass * (3*lidar_radius*lidar_radius + lidar_length*lidar_length)}" iyz="0.0"
+                     izz="${(1.0/2.0) * lidar_mass * (lidar_radius*lidar_radius)}"/>
+        </inertial>
+    </link>    
+
+    <!-- Joint 2: Connects LiDAR Mount to LiDAR Sensor -->
+    <joint name="lidar_joint" type="fixed">
+        <parent link="lidar_mount_link"/>
+        <child link="laser_frame"/>
+        <!-- Sits the bottom of the cylinder flush on top of the mount -->
+        <origin xyz="0 0 ${(lidar_mount_height / 2.0) + (lidar_length / 2.0)}" rpy="0 0 0"/>
+    </joint>
+
+</robot>

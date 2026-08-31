@@ -1,0 +1,365 @@
+[1.082s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[1.082s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffb1187400>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb12c8a90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb12c8a90>>)
+[2.339s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.339s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.341s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/bbgbot3/bbgbot3_ws'
+[2.341s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.342s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.342s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.343s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.343s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.343s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.344s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.440s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.440s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.440s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.441s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.441s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.441s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.442s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.442s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.443s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.443s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.443s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.446s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.446s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.446s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.446s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.446s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[2.446s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.447s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.447s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.447s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_driver_pkg) by extensions ['ignore', 'ignore_ament_install']
+[2.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_driver_pkg) by extension 'ignore'
+[2.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_driver_pkg) by extension 'ignore_ament_install'
+[2.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_driver_pkg) by extensions ['colcon_pkg']
+[2.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_driver_pkg) by extension 'colcon_pkg'
+[2.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_driver_pkg) by extensions ['colcon_meta']
+[2.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_driver_pkg) by extension 'colcon_meta'
+[2.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_driver_pkg) by extensions ['ros']
+[2.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_driver_pkg) by extension 'ros'
+[2.463s] DEBUG:colcon.colcon_core.package_identification:Package 'src/motor_driver_pkg' with type 'ros.ament_python' and name 'motor_driver_pkg'
+[2.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ignore', 'ignore_ament_install']
+[2.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore'
+[2.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore_ament_install'
+[2.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_pkg']
+[2.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_pkg'
+[2.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_meta']
+[2.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_meta'
+[2.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ros']
+[2.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ros'
+[2.472s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rf2o_laser_odometry' with type 'ros.ament_cmake' and name 'rf2o_laser_odometry'
+[2.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[2.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[2.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[2.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[2.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[2.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[2.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[2.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[2.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[2.479s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_cmake' and name 'robot_description'
+[2.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/teleop_pkg) by extensions ['ignore', 'ignore_ament_install']
+[2.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/teleop_pkg) by extension 'ignore'
+[2.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/teleop_pkg) by extension 'ignore_ament_install'
+[2.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/teleop_pkg) by extensions ['colcon_pkg']
+[2.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/teleop_pkg) by extension 'colcon_pkg'
+[2.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/teleop_pkg) by extensions ['colcon_meta']
+[2.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/teleop_pkg) by extension 'colcon_meta'
+[2.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/teleop_pkg) by extensions ['ros']
+[2.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/teleop_pkg) by extension 'ros'
+[2.485s] DEBUG:colcon.colcon_core.package_identification:Package 'src/teleop_pkg' with type 'ros.ament_python' and name 'teleop_pkg'
+[2.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ignore', 'ignore_ament_install']
+[2.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore'
+[2.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore_ament_install'
+[2.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_pkg']
+[2.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_pkg'
+[2.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_meta']
+[2.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_meta'
+[2.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ros']
+[2.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ros'
+[2.492s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ydlidar_ros2_driver' with type 'ros.ament_cmake' and name 'ydlidar_ros2_driver'
+[2.492s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.492s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.492s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.493s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.493s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.627s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.628s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.651s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/humble
+[2.699s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.877s] Level 5:colcon.colcon_core.verb:set package 'motor_driver_pkg' build argument 'cmake_args' from command line to 'None'
+[2.877s] Level 5:colcon.colcon_core.verb:set package 'motor_driver_pkg' build argument 'cmake_target' from command line to 'None'
+[2.877s] Level 5:colcon.colcon_core.verb:set package 'motor_driver_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.877s] Level 5:colcon.colcon_core.verb:set package 'motor_driver_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[2.877s] Level 5:colcon.colcon_core.verb:set package 'motor_driver_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[2.877s] Level 5:colcon.colcon_core.verb:set package 'motor_driver_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[2.877s] Level 5:colcon.colcon_core.verb:set package 'motor_driver_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[2.877s] Level 5:colcon.colcon_core.verb:set package 'motor_driver_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[2.878s] Level 5:colcon.colcon_core.verb:set package 'motor_driver_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.878s] DEBUG:colcon.colcon_core.verb:Building package 'motor_driver_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg', 'merge_install': False, 'path': '/home/bbgbot3/bbgbot3_ws/src/motor_driver_pkg', 'symlink_install': False, 'test_result_base': None}
+[2.879s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_args' from command line to 'None'
+[2.879s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_target' from command line to 'None'
+[2.879s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.880s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_clean_cache' from command line to 'False'
+[2.880s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_clean_first' from command line to 'False'
+[2.880s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_force_configure' from command line to 'False'
+[2.880s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'ament_cmake_args' from command line to 'None'
+[2.880s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'catkin_cmake_args' from command line to 'None'
+[2.880s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.880s] DEBUG:colcon.colcon_core.verb:Building package 'rf2o_laser_odometry' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry', 'merge_install': False, 'path': '/home/bbgbot3/bbgbot3_ws/src/rf2o_laser_odometry', 'symlink_install': False, 'test_result_base': None}
+[2.882s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[2.882s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[2.882s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.882s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[2.882s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[2.882s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[2.882s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[2.882s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[2.882s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.883s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bbgbot3/bbgbot3_ws/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bbgbot3/bbgbot3_ws/install/robot_description', 'merge_install': False, 'path': '/home/bbgbot3/bbgbot3_ws/src/robot_description', 'symlink_install': False, 'test_result_base': None}
+[2.884s] Level 5:colcon.colcon_core.verb:set package 'teleop_pkg' build argument 'cmake_args' from command line to 'None'
+[2.884s] Level 5:colcon.colcon_core.verb:set package 'teleop_pkg' build argument 'cmake_target' from command line to 'None'
+[2.884s] Level 5:colcon.colcon_core.verb:set package 'teleop_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.884s] Level 5:colcon.colcon_core.verb:set package 'teleop_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[2.884s] Level 5:colcon.colcon_core.verb:set package 'teleop_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[2.885s] Level 5:colcon.colcon_core.verb:set package 'teleop_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[2.885s] Level 5:colcon.colcon_core.verb:set package 'teleop_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[2.885s] Level 5:colcon.colcon_core.verb:set package 'teleop_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[2.885s] Level 5:colcon.colcon_core.verb:set package 'teleop_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.885s] DEBUG:colcon.colcon_core.verb:Building package 'teleop_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bbgbot3/bbgbot3_ws/build/teleop_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg', 'merge_install': False, 'path': '/home/bbgbot3/bbgbot3_ws/src/teleop_pkg', 'symlink_install': False, 'test_result_base': None}
+[2.886s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_args' from command line to 'None'
+[2.886s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_target' from command line to 'None'
+[2.887s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.887s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[2.887s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_clean_first' from command line to 'False'
+[2.887s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_force_configure' from command line to 'False'
+[2.887s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'ament_cmake_args' from command line to 'None'
+[2.887s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[2.887s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.887s] DEBUG:colcon.colcon_core.verb:Building package 'ydlidar_ros2_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver', 'merge_install': False, 'path': '/home/bbgbot3/bbgbot3_ws/src/ydlidar_ros2_driver', 'symlink_install': False, 'test_result_base': None}
+[2.888s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.891s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.892s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bbgbot3/bbgbot3_ws/src/motor_driver_pkg' with build type 'ament_python'
+[2.892s] Level 1:colcon.colcon_core.shell:create_environment_hook('motor_driver_pkg', 'ament_prefix_path')
+[2.916s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.917s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/hook/ament_prefix_path.ps1'
+[2.925s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/hook/ament_prefix_path.dsv'
+[2.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/hook/ament_prefix_path.sh'
+[2.934s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.934s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.955s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/bbgbot3/bbgbot3_ws/src/rf2o_laser_odometry' with build type 'ament_cmake'
+[2.956s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/bbgbot3/bbgbot3_ws/src/rf2o_laser_odometry'
+[2.957s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.958s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.974s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/bbgbot3/bbgbot3_ws/src/robot_description' with build type 'ament_cmake'
+[2.975s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/bbgbot3/bbgbot3_ws/src/robot_description'
+[2.976s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.976s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.994s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/bbgbot3/bbgbot3_ws/src/teleop_pkg' with build type 'ament_python'
+[2.994s] Level 1:colcon.colcon_core.shell:create_environment_hook('teleop_pkg', 'ament_prefix_path')
+[2.996s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/hook/ament_prefix_path.ps1'
+[3.001s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/hook/ament_prefix_path.dsv'
+[3.004s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/hook/ament_prefix_path.sh'
+[3.007s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.007s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.154s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bbgbot3/bbgbot3_ws/src/motor_driver_pkg'
+[4.156s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.156s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.184s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry -- -j4 -l4
+[4.219s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bbgbot3/bbgbot3_ws/build/robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/robot_description -- -j4 -l4
+[5.487s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/bbgbot3/bbgbot3_ws/src/teleop_pkg'
+[5.488s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.489s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.523s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry -- -j4 -l4
+[5.567s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry
+[5.569s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bbgbot3/bbgbot3_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/robot_description -- -j4 -l4
+[5.582s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bbgbot3/bbgbot3_ws/build/robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/robot_description
+[5.653s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rf2o_laser_odometry)
+[5.663s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/rf2o_laser_odometry
+[5.694s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry' for CMake module files
+[5.698s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry' for CMake config files
+[5.701s] Level 1:colcon.colcon_core.shell:create_environment_hook('rf2o_laser_odometry', 'cmake_prefix_path')
+[5.703s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.ps1'
+[5.707s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.dsv'
+[5.710s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.sh'
+[5.714s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/lib'
+[5.716s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/bin'
+[5.716s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/lib/pkgconfig/rf2o_laser_odometry.pc'
+[5.717s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/lib/python3.10/site-packages'
+[5.720s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/bin'
+[5.723s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.ps1'
+[5.729s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv'
+[5.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.sh'
+[5.739s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.bash'
+[5.746s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.zsh'
+[5.751s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/colcon-core/packages/rf2o_laser_odometry)
+[5.755s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rf2o_laser_odometry)
+[5.756s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry' for CMake module files
+[5.760s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry' for CMake config files
+[5.762s] Level 1:colcon.colcon_core.shell:create_environment_hook('rf2o_laser_odometry', 'cmake_prefix_path')
+[5.763s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.ps1'
+[5.765s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.dsv'
+[5.768s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.sh'
+[5.771s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/lib'
+[5.772s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/bin'
+[5.773s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/lib/pkgconfig/rf2o_laser_odometry.pc'
+[5.774s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/lib/python3.10/site-packages'
+[5.776s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/bin'
+[5.777s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.ps1'
+[5.781s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv'
+[5.784s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.sh'
+[5.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.bash'
+[5.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.zsh'
+[5.794s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bbgbot3/bbgbot3_ws/install/rf2o_laser_odometry/share/colcon-core/packages/rf2o_laser_odometry)
+[5.797s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/bbgbot3/bbgbot3_ws/src/ydlidar_ros2_driver' with build type 'ament_cmake'
+[5.797s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/bbgbot3/bbgbot3_ws/src/ydlidar_ros2_driver'
+[5.799s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.800s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.824s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[5.828s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bbgbot3/bbgbot3_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/robot_description
+[5.830s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description' for CMake module files
+[5.835s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description' for CMake config files
+[5.838s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[5.840s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[5.843s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[5.846s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[5.849s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description/bin'
+[5.850s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description/lib/pkgconfig/robot_description.pc'
+[5.851s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description/lib/python3.10/site-packages'
+[5.853s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description/bin'
+[5.855s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.ps1'
+[5.858s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.dsv'
+[5.861s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.sh'
+[5.864s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.bash'
+[5.866s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.zsh'
+[5.868s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bbgbot3/bbgbot3_ws/install/robot_description/share/colcon-core/packages/robot_description)
+[5.871s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[5.873s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description' for CMake module files
+[5.876s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description' for CMake config files
+[5.877s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[5.878s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[5.881s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[5.883s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[5.887s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description/bin'
+[5.887s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description/lib/pkgconfig/robot_description.pc'
+[5.889s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description/lib/python3.10/site-packages'
+[5.890s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/robot_description/bin'
+[5.892s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.ps1'
+[5.896s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.dsv'
+[5.899s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.sh'
+[5.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.bash'
+[5.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/robot_description/share/robot_description/package.zsh'
+[5.908s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bbgbot3/bbgbot3_ws/install/robot_description/share/colcon-core/packages/robot_description)
+[5.931s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver -- -j4 -l4
+[6.322s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver -- -j4 -l4
+[6.337s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver
+[6.416s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar_ros2_driver)
+[6.417s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver' for CMake module files
+[6.421s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver' for CMake config files
+[6.423s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/bbgbot3/bbgbot3_ws/build/ydlidar_ros2_driver
+[6.425s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_ros2_driver', 'cmake_prefix_path')
+[6.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.ps1'
+[6.430s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.dsv'
+[6.432s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.sh'
+[6.436s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/lib'
+[6.437s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/bin'
+[6.437s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/lib/pkgconfig/ydlidar_ros2_driver.pc'
+[6.438s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/lib/python3.10/site-packages'
+[6.440s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/bin'
+[6.442s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.ps1'
+[6.445s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv'
+[6.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.sh'
+[6.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.bash'
+[6.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.zsh'
+[6.454s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/colcon-core/packages/ydlidar_ros2_driver)
+[6.457s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar_ros2_driver)
+[6.458s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver' for CMake module files
+[6.462s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver' for CMake config files
+[6.464s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_ros2_driver', 'cmake_prefix_path')
+[6.465s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.ps1'
+[6.467s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.dsv'
+[6.469s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.sh'
+[6.473s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/lib'
+[6.473s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/bin'
+[6.474s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/lib/pkgconfig/ydlidar_ros2_driver.pc'
+[6.475s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/lib/python3.10/site-packages'
+[6.476s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/bin'
+[6.478s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.ps1'
+[6.481s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv'
+[6.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.sh'
+[6.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.bash'
+[6.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.zsh'
+[6.492s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bbgbot3/bbgbot3_ws/install/ydlidar_ros2_driver/share/colcon-core/packages/ydlidar_ros2_driver)
+[7.964s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: rotate, build_py, egg_info, extract_messages, install, build_ext, symlink_data, install_headers, clean, install_lib, build_scripts, update_catalog, check, sdist, bdist, upload, install_egg_info, setopt, dist_info, saveopts, upload_docs, alias, easy_install, develop, install_data, bdist_rpm, init_catalog, test, compile_catalog, build, install_scripts, bdist_egg, register, bdist_dumb, build_clib
+[7.972s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: rotate, build_py, egg_info, extract_messages, install, build_ext, symlink_data, install_headers, clean, install_lib, build_scripts, update_catalog, check, sdist, bdist, upload, install_egg_info, setopt, dist_info, saveopts, upload_docs, alias, easy_install, develop, install_data, bdist_rpm, init_catalog, test, compile_catalog, build, install_scripts, bdist_egg, register, bdist_dumb, build_clib
+[7.984s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bbgbot3/bbgbot3_ws/src/motor_driver_pkg': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_driver_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/install.log --install-scripts $base/lib/motor_driver_pkg --single-version-externally-managed install_data
+[7.990s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/bbgbot3/bbgbot3_ws/src/teleop_pkg': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/teleop_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teleop_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/teleop_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/teleop_pkg/install.log --install-scripts $base/lib/teleop_pkg --single-version-externally-managed install_data
+[9.501s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg' for CMake module files
+[9.503s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bbgbot3/bbgbot3_ws/src/teleop_pkg' returned '0': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/teleop_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teleop_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/teleop_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/teleop_pkg/install.log --install-scripts $base/lib/teleop_pkg --single-version-externally-managed install_data
+[9.505s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg' for CMake config files
+[9.509s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib'
+[9.510s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/bin'
+[9.510s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/pkgconfig/teleop_pkg.pc'
+[9.511s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages'
+[9.511s] Level 1:colcon.colcon_core.shell:create_environment_hook('teleop_pkg', 'pythonpath')
+[9.512s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/hook/pythonpath.ps1'
+[9.514s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/hook/pythonpath.dsv'
+[9.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/hook/pythonpath.sh'
+[9.520s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/bin'
+[9.520s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(teleop_pkg)
+[9.521s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/package.ps1'
+[9.524s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/package.dsv'
+[9.527s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/package.sh'
+[9.529s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/package.bash'
+[9.531s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/teleop_pkg/package.zsh'
+[9.532s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/share/colcon-core/packages/teleop_pkg)
+[9.535s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg' for CMake module files
+[9.538s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/bbgbot3/bbgbot3_ws/src/motor_driver_pkg' returned '0': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_driver_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/motor_driver_pkg/install.log --install-scripts $base/lib/motor_driver_pkg --single-version-externally-managed install_data
+[9.540s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg' for CMake config files
+[9.544s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib'
+[9.545s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/bin'
+[9.545s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/pkgconfig/motor_driver_pkg.pc'
+[9.546s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/lib/python3.10/site-packages'
+[9.546s] Level 1:colcon.colcon_core.shell:create_environment_hook('motor_driver_pkg', 'pythonpath')
+[9.547s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/hook/pythonpath.ps1'
+[9.549s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/hook/pythonpath.dsv'
+[9.551s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/hook/pythonpath.sh'
+[9.555s] Level 1:colcon.colcon_core.environment:checking '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/bin'
+[9.555s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(motor_driver_pkg)
+[9.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/package.ps1'
+[9.559s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/package.dsv'
+[9.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/package.sh'
+[9.564s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/package.bash'
+[9.566s] INFO:colcon.colcon_core.shell:Creating package script '/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/motor_driver_pkg/package.zsh'
+[9.567s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/bbgbot3/bbgbot3_ws/install/motor_driver_pkg/share/colcon-core/packages/motor_driver_pkg)
+[9.568s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[9.569s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[9.570s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[9.570s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[9.573s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[9.574s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bbgbot3/bbgbot3_ws/install/local_setup.ps1'
+[9.578s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/bbgbot3/bbgbot3_ws/install/_local_setup_util_ps1.py'
+[9.586s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bbgbot3/bbgbot3_ws/install/setup.ps1'
+[9.592s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bbgbot3/bbgbot3_ws/install/local_setup.sh'
+[9.595s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/bbgbot3/bbgbot3_ws/install/_local_setup_util_sh.py'
+[9.598s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bbgbot3/bbgbot3_ws/install/setup.sh'
+[9.604s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bbgbot3/bbgbot3_ws/install/local_setup.bash'
+[9.610s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bbgbot3/bbgbot3_ws/install/setup.bash'
+[9.615s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/bbgbot3/bbgbot3_ws/install/local_setup.zsh'
+[9.619s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/bbgbot3/bbgbot3_ws/install/setup.zsh'

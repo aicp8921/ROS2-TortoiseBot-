@@ -1,0 +1,21 @@
+[4.406s] Invoking command in '/home/bbgbot3/bbgbot3_ws/src/teleop_pkg': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/teleop_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teleop_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/teleop_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/teleop_pkg/install.log --install-scripts $base/lib/teleop_pkg --single-version-externally-managed install_data
+[5.535s] running egg_info
+[5.537s] writing ../../build/teleop_pkg/teleop_pkg.egg-info/PKG-INFO
+[5.538s] writing dependency_links to ../../build/teleop_pkg/teleop_pkg.egg-info/dependency_links.txt
+[5.539s] writing entry points to ../../build/teleop_pkg/teleop_pkg.egg-info/entry_points.txt
+[5.540s] writing requirements to ../../build/teleop_pkg/teleop_pkg.egg-info/requires.txt
+[5.541s] writing top-level names to ../../build/teleop_pkg/teleop_pkg.egg-info/top_level.txt
+[5.548s] reading manifest file '../../build/teleop_pkg/teleop_pkg.egg-info/SOURCES.txt'
+[5.552s] writing manifest file '../../build/teleop_pkg/teleop_pkg.egg-info/SOURCES.txt'
+[5.553s] running build
+[5.553s] running build_py
+[5.554s] running install
+[5.556s] running install_lib
+[5.561s] running install_data
+[5.562s] running install_egg_info
+[5.569s] removing '/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages/teleop_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[5.571s] Copying ../../build/teleop_pkg/teleop_pkg.egg-info to /home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages/teleop_pkg-0.0.0-py3.10.egg-info
+[5.576s] running install_scripts
+[5.659s] Installing teleop script to /home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/teleop_pkg
+[5.661s] writing list of installed files to '/home/bbgbot3/bbgbot3_ws/build/teleop_pkg/install.log'
+[5.782s] Invoked command in '/home/bbgbot3/bbgbot3_ws/src/teleop_pkg' returned '0': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/teleop_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/teleop_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teleop_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/teleop_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/teleop_pkg/install.log --install-scripts $base/lib/teleop_pkg --single-version-externally-managed install_data
