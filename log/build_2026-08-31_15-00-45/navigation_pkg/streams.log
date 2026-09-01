@@ -1,0 +1,20 @@
+[5.423s] Invoking command in '/home/bbgbot3/bbgbot3_ws/src/navigation_pkg': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/navigation_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/navigation_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/navigation_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/navigation_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/navigation_pkg/install.log --install-scripts $base/lib/navigation_pkg --single-version-externally-managed install_data
+[6.959s] running egg_info
+[6.963s] writing ../../build/navigation_pkg/navigation_pkg.egg-info/PKG-INFO
+[6.965s] writing dependency_links to ../../build/navigation_pkg/navigation_pkg.egg-info/dependency_links.txt
+[6.966s] writing entry points to ../../build/navigation_pkg/navigation_pkg.egg-info/entry_points.txt
+[6.968s] writing requirements to ../../build/navigation_pkg/navigation_pkg.egg-info/requires.txt
+[6.969s] writing top-level names to ../../build/navigation_pkg/navigation_pkg.egg-info/top_level.txt
+[6.981s] reading manifest file '../../build/navigation_pkg/navigation_pkg.egg-info/SOURCES.txt'
+[6.987s] writing manifest file '../../build/navigation_pkg/navigation_pkg.egg-info/SOURCES.txt'
+[6.988s] running build
+[6.988s] running build_py
+[6.994s] running install
+[6.995s] running install_lib
+[7.002s] running install_data
+[7.005s] running install_egg_info
+[7.014s] removing '/home/bbgbot3/bbgbot3_ws/install/navigation_pkg/lib/python3.10/site-packages/navigation_pkg-0.0.1-py3.10.egg-info' (and everything under it)
+[7.016s] Copying ../../build/navigation_pkg/navigation_pkg.egg-info to /home/bbgbot3/bbgbot3_ws/install/navigation_pkg/lib/python3.10/site-packages/navigation_pkg-0.0.1-py3.10.egg-info
+[7.023s] running install_scripts
+[7.121s] writing list of installed files to '/home/bbgbot3/bbgbot3_ws/build/navigation_pkg/install.log'
+[7.352s] Invoked command in '/home/bbgbot3/bbgbot3_ws/src/navigation_pkg' returned '0': PYTHONPATH=/home/bbgbot3/bbgbot3_ws/build/navigation_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bbgbot3/bbgbot3_ws/install/navigation_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/navigation_pkg build --build-base /home/bbgbot3/bbgbot3_ws/build/navigation_pkg/build install --record /home/bbgbot3/bbgbot3_ws/build/navigation_pkg/install.log --install-scripts $base/lib/navigation_pkg --single-version-externally-managed install_data

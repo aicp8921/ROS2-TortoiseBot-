@@ -10,7 +10,9 @@ setup.py
 ../../build/navigation_pkg/navigation_pkg.egg-info/zip-safe
 config/localization.yaml
 config/map_server.yaml
+config/nav2_params.yaml
 launch/localization.launch.py
+launch/navigation.launch.py
 navigation_pkg/__init__.py
 resource/navigation_pkg
 test/test_copyright.py

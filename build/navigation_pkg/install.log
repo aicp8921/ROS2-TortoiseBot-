@@ -2,8 +2,10 @@
 /home/bbgbot3/bbgbot3_ws/install/navigation_pkg/lib/python3.10/site-packages/navigation_pkg/__pycache__/__init__.cpython-310.pyc
 /home/bbgbot3/bbgbot3_ws/install/navigation_pkg/share/ament_index/resource_index/packages/navigation_pkg
 /home/bbgbot3/bbgbot3_ws/install/navigation_pkg/share/navigation_pkg/package.xml
+/home/bbgbot3/bbgbot3_ws/install/navigation_pkg/share/navigation_pkg/launch/navigation.launch.py
 /home/bbgbot3/bbgbot3_ws/install/navigation_pkg/share/navigation_pkg/launch/localization.launch.py
 /home/bbgbot3/bbgbot3_ws/install/navigation_pkg/share/navigation_pkg/config/localization.yaml
+/home/bbgbot3/bbgbot3_ws/install/navigation_pkg/share/navigation_pkg/config/nav2_params.yaml
 /home/bbgbot3/bbgbot3_ws/install/navigation_pkg/share/navigation_pkg/config/map_server.yaml
 /home/bbgbot3/bbgbot3_ws/install/navigation_pkg/lib/python3.10/site-packages/navigation_pkg-0.0.1-py3.10.egg-info/PKG-INFO
 /home/bbgbot3/bbgbot3_ws/install/navigation_pkg/lib/python3.10/site-packages/navigation_pkg-0.0.1-py3.10.egg-info/top_level.txt
